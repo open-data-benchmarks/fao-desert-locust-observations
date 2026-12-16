@@ -1,0 +1,322 @@
+{
+  "repo": "fao-desert-locust-observations",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "fao_desert_locust_shards.parquet",
+      "rows": 135,
+      "bytes": 2773,
+      "columns": [
+        {
+          "column": "shard_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "locust_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "part",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "expected",
+          "type": "BIGINT"
+        },
+        {
+          "column": "rows",
+          "type": "BIGINT"
+        },
+        {
+          "column": "done",
+          "type": "BIGINT"
+        }
+      ],
+      "sample_rows": 135
+    },
+    {
+      "file": "fao_desert_locust_observations.parquet",
+      "rows": 1088389,
+      "bytes": 32561992,
+      "columns": [
+        {
+          "column": "shard_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Report_ID",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Day",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Obs_Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Month",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Latitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Longitude",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "District",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Region",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Village",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "RAMSES_Locust_Type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Locust_Type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Locust_Presence",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Locust_Phase",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Species",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Activity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Behaviour",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Maturity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Dominant_Maturity",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Colour",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Cohesion",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Density_Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Density_Unit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Swarm_Size_Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Swarm_Size_Unit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Swarm_Shape",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Swarm_Flying_From",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Swarm_Flying_To",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Swarm_Flying_Height",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Band_Size_Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Band_Size_Unit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Breeding",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Vegetation_State",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Vegetation_Density",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Soil_Moisture",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Soil_Type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Topography",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Observation_Reliability",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Observation_Status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Observation_Confirmation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Data_Collection_Method",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Sum_Area_Treated_ha",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Pesticide_Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Pesticide_Quantity_Sum",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Pesticide_Quantity_Unit",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Control_Method",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Application_Method",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Control_Mortality_AVG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Crop_Damage_AVG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Pasture_Damage_AVG",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Last_Rain_Amount_Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Last_Rain_Start_Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Last_Rain_End_Date",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Wind_Direction_From",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Wind_Direction_Start",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Wind_Direction_End",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Duplicate_Observation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Primary_Observation",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Presence_Type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "No_of_Observation_of_a_Swarm_as_Present",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "No_of_Observation_of_a_Band_as_Present",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "No_of_Observation_of_Adults_as_Present",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "No_of_Observation_of_Hoppers_as_Present",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "No_of_Controlled_Observations",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Report_Ref",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Report_Comments",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
