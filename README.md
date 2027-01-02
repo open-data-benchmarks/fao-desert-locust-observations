@@ -1,3 +1,5 @@
+> **Upstream Provenance & License Notice**: Original author: **xiaoyangyyy (GitHub)**; original source: https://github.com/xiaoyangyyy/fao-desert-locust; original license: **No License Specified (All Rights Reserved / LICENSE=NONE)**. Processing by Open Data Benchmarks: converted source files into columnar ZSTD Parquet / UTF-8 CSV and added schema documentation. No ownership is claimed; the original upstream license governs all use and redistribution.
+
 # FAO Global Desert Locust Field Observations Dataset (2004–2025, 1.08M+ Records)
 
 > Over 1.08 million FAO desert locust field observations (swarms, bands, adults, hoppers, 2004–2025) converted from SQLite to ZSTD Parquet.
